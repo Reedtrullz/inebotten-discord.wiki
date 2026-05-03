@@ -12,3 +12,4 @@ Inebotten er en kraftfull norsk Discord-selvbot utviklet i Python. Den kombinere
 1.  **Installasjon:** Se [[Installasjon og oppsett]]
 2.  **Kommandoer:** Se [[Kommandooversikt]]
 3.  **Teknisk info:** Se [[Systemarkitektur]]
+4.  **Sikkerhet:** Se [[Sikkerhet og Personvern]]
